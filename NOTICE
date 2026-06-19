@@ -1,0 +1,21 @@
+Hanpass
+=======
+
+Hanpass is a branded fork derived from Hermes Agent by Nous Research.
+
+Upstream project:
+  https://github.com/NousResearch/hermes-agent
+
+Imported upstream revision:
+  c02192ff6ace129fc9bcc2f8907eabd6eb3f0f1d
+
+Hermes Agent is licensed under the MIT License. The upstream copyright and
+license text are preserved in LICENSE. Hanpass changes product naming,
+user-facing commands, default local configuration paths, terminal/dashboard
+branding, and compatibility aliases. Internal module names may continue to use
+Hermes identifiers to preserve compatibility and reduce divergence from
+upstream.
+
+"Hermes" and "Nous Research" names are referenced only for attribution,
+license compliance, and compatibility notes. Hanpass is not presented as an
+official Nous Research product.
